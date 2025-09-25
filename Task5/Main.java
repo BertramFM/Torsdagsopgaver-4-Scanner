@@ -16,11 +16,15 @@ class Main {
 
 		menu.displayMenu();
 
-		String userChoice = manu.promptUser();
+		String userChoice = menu.promptUser();
 
-		public static void doActions(int action){
+		int action = Integer.parseInt(userChoice);
+	}
 
-			switch(action) {
+
+	public static void doActions(int action){
+
+		switch(action) {
 			case 1:
 				System.out.println("Starting the game now");
 				break;
@@ -33,8 +37,9 @@ class Main {
 			case 4:
 				System.out.println("Ending game");
 				break;
-			}
-
+			default:
+                System.out.println("Invalid choice. Please type a number");
 		}
+
 	}
 }
