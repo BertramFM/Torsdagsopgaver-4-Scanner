@@ -14,11 +14,13 @@ class Main {
 
 		GameMenu menu = new GameMenu(actions);
 
-		menu.displayMenu();
+		//menu.displayMenu();
 
 		String userChoice = menu.promptUser();
 
 		int action = Integer.parseInt(userChoice);
+
+		doActions(action);
 	}
 
 
