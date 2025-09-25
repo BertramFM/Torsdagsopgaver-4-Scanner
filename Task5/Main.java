@@ -15,5 +15,26 @@ class Main {
 		GameMenu menu = new GameMenu(actions);
 
 		menu.displayMenu();
+
+		String userChoice = manu.promptUser();
+
+		public static void doActions(int action){
+
+			switch(action) {
+			case 1:
+				System.out.println("Starting the game now");
+				break;
+			case 2:
+				System.out.println("Fetching previously saved game data");
+				break;
+			case 3:
+				System.out.println("Game paused");
+				break;
+			case 4:
+				System.out.println("Ending game");
+				break;
+			}
+
+		}
 	}
 }
