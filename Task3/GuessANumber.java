@@ -38,7 +38,7 @@ public class GuessANumber {
             }
         } else {
             // if input was not numeric show an error message and call this method recursively
-            System.out.println("Input was not a number, try again");
+            System.out.println("Input was not a (whole) number, try again");
             makeAGuess();
         }
     }

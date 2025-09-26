@@ -22,12 +22,12 @@ class Main {
 		team5.addPlayer("Richarlison");
 		team6.addPlayer("Kane");
 
-		System.out.println(team1.toString());
-		System.out.println(team2.toString());
-		System.out.println(team3.toString());
-		System.out.println(team4.toString());
-		System.out.println(team5.toString());
-		System.out.println(team6.toString());
+		System.out.println(team1); // When you call the team1, it automatically calls the toString method
+		System.out.println(team2);
+		System.out.println(team3);
+		System.out.println(team4);
+		System.out.println(team5);
+		System.out.println(team6);
 
 
 	}

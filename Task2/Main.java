@@ -21,8 +21,6 @@ class Main {
 		int retirementAge = (67 - age);
 
 		System.out.println("You have " + retirementAge + " years until you can retire\n");
-
+		
 	}
-
-
 }

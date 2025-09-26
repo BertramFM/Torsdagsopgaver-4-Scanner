@@ -25,7 +25,6 @@ class Main {
 
 
 	public static void doActions(int action){
-
 		switch(action) {
 			case 1:
 				System.out.println("Starting the game now");
@@ -42,6 +41,5 @@ class Main {
 			default:
                 System.out.println("Invalid choice. Please type a number");
 		}
-
 	}
 }
